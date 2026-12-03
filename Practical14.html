@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 200px;
+            padding: 20px;
+            border: 2px solid brown;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+
+            .menu {
+                flex-direction: column;
+            }
+
+            .item {
+                width: 80%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <h2>Pizza</h2>
+            <p>Price: ₹200</p>
+        </div>
+
+        <div class="item">
+            <h2>Burger</h2>
+            <p>Price: ₹100</p>
+        </div>
+
+        <div class="item">
+            <h2>Pasta</h2>
+            <p>Price: ₹150</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
