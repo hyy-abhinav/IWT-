@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            width: 280px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 600px) {
+
+            .card {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Events</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="event1.jpg"
+                 alt="Annual college festival"
+                 loading="lazy">
+
+            <h2>Annual Fest</h2>
+
+            <p>Join our annual college festival.</p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="event2.jpg"
+                 alt="College sports event"
+                 loading="lazy">
+
+            <h2>Sports Day</h2>
+
+            <p>Participate in sports activities.</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
