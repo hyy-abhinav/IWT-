@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Layout</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 200px;
+            background-color: lightblue;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mt {
+            margin-top: 20px;
+        }
+
+        .p {
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="text-center">
+            College Website
+        </h1>
+
+        <div class="row mt">
+
+            <div class="col">
+                <h2>About Us</h2>
+                <p>Welcome to our college.</p>
+            </div>
+
+            <div class="col">
+                <h2>Courses</h2>
+                <p>CSE, IT, ECE and Mechanical.</p>
+            </div>
+
+            <div class="col">
+                <h2>Contact</h2>
+                <p>contact@college.com</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
