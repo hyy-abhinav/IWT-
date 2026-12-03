@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            flex: 1;
+        }
+
+        @media (max-width: 768px) {
+
+            .container {
+                flex-direction: column;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            header {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Latest developments in technology.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Latest updates from the sports world.</p>
+        </div>
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>Latest education updates.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
