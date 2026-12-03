@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Selectors</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            font-size: 25px;
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Pseudo Selectors</h1>
+
+    <p>This is the first paragraph.</p>
+
+    <p>This is another paragraph.</p>
+
+    <a href="https://www.google.com">
+        Visit Website
+    </a>
+
+    <br><br>
+
+    <button>Click Here</button>
+
+</body>
+</html>
