@@ -1,0 +1,19 @@
+PRACTICAL NO.: 15
+
+PRACTICAL TITLE: Create a basic Campus News Webpage Using CSS Flexbox, Viewport Units, and Media Queries.
+
+AIM: To understand and implement mobile-first responsive web design using the viewport meta tag, CSS Flexbox, viewport height units (vh),
+and @media breakpoints to adapt layouts across mobile, tablet, and desktop screens.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents a "Campus News" webpage titled "Campus News Daily" built with a mobile-first responsive layout.
+It configures the viewport meta tag for proper device scaling and uses box-sizing: border-box across all elements. 
+The <header> is styled with a dark blue background (#1e3a8a), white centered text, and responsive vertical padding using viewport height units (padding: 2vh).
+The news container (<div class="news-box">) uses display: flex with flex-direction: column and gap: 12px so the three <article> cards (TechFest 2026, Sports Day, and Exam Notice)
+stack vertically on small mobile screens. Using a CSS media query (@media (min-width: 600px)), the layout switches to flex-direction: row with flex: 1 on each article
+so all three news cards align evenly side by side on tablet and desktop screens.
+
+OUTPUT: A responsive campus news webpage that displays news articles in a single vertical column on mobile screens and automatically arranges them into equal horizontal columns on wider screens.
