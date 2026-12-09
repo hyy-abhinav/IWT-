@@ -1,0 +1,52 @@
+Theory / Procedure:
+1. Client–Server Architecture: 
+Client–server architecture is a distributed computing model in which tasks and workloads are partitioned between providers of a resource or service (Servers) and service requesters (Clients).
+• Client: The front-end device or software application (such as a web browser) that initiates communication, sends requests for data/resources, and renders the returned results for the user.
+• Server: A dedicated computer or software process that listens for incoming network connections, processes client requests, interacts with databases or file systems, and returns a response.
+• Communication Protocol: Clients and servers communicate over a network using standardized protocols such as HTTP (Hypertext Transfer Protocol) or HTTPS (HTTP Secure).
+
+2. HTTP Request–Response Cycle: 1) The client resolves the domain name via DNS and opens a TCP/TLS connection.
+2) The client sends an HTTP Request containing a Method (GET, POST, PUT, DELETE), Request URL/Path, Headers, and an optional Body.
+3) The server processes the request and sends back an HTTP Response containing a Status Code (e.g., 200 OK, 404 Not Found),
+Response Headers, and the requested payload (HTML, CSS, JSON, images).
+
+3. Steps to Observe HTTP Traffic in Browser Developer Tools:
+1) Open Google Chrome or Edge and press F12 (or Ctrl+Shift+I) to open Developer Tools.
+2) Click on the 'Network' tab and ensure recording is active.
+3) Load a webpage (e.g., http://127.0.0.1:5500/index.html or https://example.com) and press Ctrl+R to reload.
+4) Select the primary HTML document request in the Name column and inspect the 'Headers'
+(General, Request Headers, Response Headers), 'Payload', and 'Response' sub-tabs.
+
+4. Important Components of an HTTP Request
+An HTTP request consists of the following components:
+- Request Method: Specifies the action to be performed, such as GET (retrieve data) and POST (send data).
+- Request URL: Specifies the address of the requested resource.
+- Request Headers: Contain additional information such as browser details, accepted content types and cookies.
+- Request Body: Contains data sent to the server, mainly in POST and PUT requests.
+
+5. Important Components of an HTTP Response
+An HTTP response contains the following components:
+- Status Code: Indicates whether the request was successful or encountered an error.
+- Response Headers: Provide information about the server, content type and caching.
+- Response Body: Contains the actual data returned by the server, such as HTML, CSS, images or JSON.
+Some common HTTP status codes are:
+Status Code	Meaning
+200 OK	Request successful
+301 Moved Permanently	Resource has been moved
+400 Bad Request	Invalid request
+403 Forbidden	Access denied
+404 Not Found	Resource not found
+500 Internal Server Error	Server encountered an error
+
+6. Observation Using Browser Developer Tools
+After opening a webpage and inspecting its Network tab, the following observations can be made:
+1. The browser sends an HTTP request to the server.
+2. The Network tab displays the requested resource and its request method.
+3. The Headers section displays request and response information.
+4. The Status Code indicates whether the request was successful.
+5. The Response section displays the content returned by the server.
+6. The browser uses the received response to display the webpage.
+
+7. Result
+The client–server architecture and HTTP request–response cycle were studied successfully.
+Browser Developer Tools were used to observe HTTP requests and responses, including request methods, headers, status codes and response data.
