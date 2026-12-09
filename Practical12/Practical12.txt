@@ -1,0 +1,19 @@
+PRACTICAL NO.: 12
+
+PRACTICAL TITLE: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+AIM: To understand and apply different types of CSS selectors (element, class, ID, attribute, and child combinator) as well as 
+CSS inheritance and selector specificity rules on a student profile card.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents a student profile webpage titled "CSS Selectors - Chirag Pahwa" featuring a profile card (<div class="card">) 
+styled with internal CSS. It demonstrates CSS inheritance by setting font-family: Arial, sans-serif and padding: 20px on the <body> tag so child elements inherit the font.
+It uses a child combinator selector (.card > h2) to add a solid bottom border (2px solid #1e3a8a) to the student heading ("Student: Chirag Pahwa (2610990657)"). 
+To demonstrate selector specificity, an element selector (p) styles normal paragraphs in navy, a class selector (.bio) overrides the element selector 
+to turn the second paragraph green, and an ID selector (#imp-note) overrides both the tag and class selectors to display the third paragraph in bold red text.
+An attribute selector (a[target="_blank"]) is also defined to style external links in bold orange.
+
+OUTPUT: A student profile webpage clearly displaying how inheritance and CSS specificity (Element < Class < ID) control text colors and borders across different elements.
