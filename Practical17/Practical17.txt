@@ -1,0 +1,22 @@
+PRACTICAL NO.: 17
+
+PRACTICAL TITLE:
+Demonstrate CSS Keyframe Animations and Styles on a Webpage.
+
+AIM:
+To design and animate webpage elements using CSS @keyframes animations, transitions, and transform properties.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a centered webpage featuring a blinking status badge and an interactive content card.
+It uses CSS @keyframes (blink) to continuously fade a red Live Evaluation badge in and out,
+alongside CSS transition and transform: scale(1.05) properties to smoothly enlarge a bordered card when hovered over.
+
+OUTPUT:
+A centered webpage displaying a red Live Evaluation badge with a continuous blinking animation at the top,
+followed by a bordered Hover Card that smoothly scales up when hovered over with the mouse.
