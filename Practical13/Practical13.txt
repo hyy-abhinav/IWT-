@@ -1,0 +1,18 @@
+PRACTICAL NO.: 13
+
+PRACTICAL TITLE: Design a Product Card Webpage Demonstrating the CSS Box Model (Content, Padding, Border, Margin, and Box-Sizing).
+
+AIM: To understand and apply CSS Box Model properties including width, padding, border, margin, box-sizing, border-radius, and box-shadow to build a centered product card layout.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents a "Box Model Card" webpage displaying a product card (<div class="card">) for an "IWT Study Kit".
+It applies the universal selector (*) with box-sizing: border-box so padding and borders are included within the element's total width. 
+The .card container uses a fixed width of 280px, auto horizontal margins (margin: 20px auto) to center the card on the page,
+15px internal padding, a 2px solid border (#cbd5e1), rounded corners (border-radius: 8px), and a subtle drop shadow (box-shadow).
+Inside the card, it displays a heading, course description, a bold green price tag (.price using the Indian Rupee HTML entity &#8377;499),
+and a full-width blue "Buy Now" button styled with internal padding, rounded corners, and a pointer cursor.
+
+OUTPUT: A clean, centered product card webpage demonstrating proper spacing, borders, padding, margins, and box-sizing behavior.
