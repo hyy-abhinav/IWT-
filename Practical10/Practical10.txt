@@ -1,0 +1,18 @@
+PRACTICAL NO.: 10
+
+PRACTICAL TITLE: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+AIM: To improve the student portal webpage by adding semantic HTML5 tags, meaningful image alt text, and clearly labeled form controls for better usability.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical improves the "Chitkara Accessible Portal" webpage by making it cleaner and easier to navigate using a keyboard or assistive tools.
+It uses semantic HTML elements (<header>, <nav>, <main>, and <section>) along with readable Arial sans-serif typography and 1.5 line spacing. 
+For keyboard-friendly navigation, a "Skip to Content" link (.skip) is placed at the top so users pressing Tab can jump straight to the main content (#main-area),
+and blue focus outlines (2px solid #2563eb) highlight active inputs and buttons.
+In the Student Details section (#info), the profile image includes descriptive alternative text ("Photo of student") alongside the student's name and roll number. 
+In the Quick Query section (#form), accessible form controls are created using proper <label> tags linked to the Full Name (marked required) and Roll No fields, along with a helper note ("Enter your 10-digit Chitkara roll number.") and a Submit button.
+
+OUTPUT: An improved, accessible student portal webpage with semantic structure, keyboard skip navigation, visible focus outlines, descriptive image alt text, and clearly labeled form fields.
