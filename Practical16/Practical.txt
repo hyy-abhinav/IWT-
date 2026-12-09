@@ -1,0 +1,22 @@
+PRACTICAL NO.: 16
+
+PRACTICAL TITLE:
+Demonstrate CSS Pseudo-classes and Pseudo-elements on a Webpage.
+
+AIM:
+To design and style a webpage using CSS pseudo-classes (:nth-child(), :hover) and pseudo-elements (::before, ::after).
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a webpage displaying a list of web technology topics and an interactive button. 
+It uses CSS pseudo-elements (::before and ::after) to insert decorative content before a heading and append a NEW badge to a specific list item, 
+alongside pseudo-classes (:nth-child(even) and :hover) to apply alternating row shading and interactive button hover effects.
+
+OUTPUT:
+A styled webpage displaying a heading prefixed with a blue [#] symbol, a bulleted list with alternating row background color and a red - NEW tag on the second item,
+and an interactive Hover Me button that changes color when hovered over.
