@@ -1,0 +1,18 @@
+PRACTICAL NO.: 11
+
+PRACTICAL TITLE: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+AIM: To understand and apply the three ways of adding CSS (inline, internal, and external) along with class selectors, color formats, measurement units (px and rem), 
+and basic text styling on a webpage.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents a webpage titled "CSS Styling Types" that demonstrates all three CSS implementation methods in one document.
+First, it links an external stylesheet ("style.css") using the <link> tag in the <head> section to style the paragraph (<p class="ext-text">). 
+Second, it defines internal CSS inside a <style> tag using a class selector (.internal-box) to style a <div> box with a light blue background (#e0f2fe), 
+a solid left border (4px solid #0284c7), padding (12px), margin (15px 0), and relative font sizing (1.1rem). 
+Third, it applies inline CSS directly to the <h1> heading ("Styling Methods in CSS") using the style attribute to set a dark blue text color (#1e3a8a) and center alignment.
+
+OUTPUT: A styled webpage displaying a centered heading formatted with inline CSS, a highlighted content box styled with internal CSS, and a paragraph styled through an external CSS file.
