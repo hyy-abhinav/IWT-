@@ -1,0 +1,18 @@
+PRACTICAL NO.: 14
+
+PRACTICAL TITLE: Design a Responsive Hostel Canteen Menu Webpage Using CSS Flexbox Layout.
+
+AIM: To understand and apply CSS Flexbox container properties (display: flex, flex-direction, flex-wrap, justify-content, gap)
+and flex item properties (flex shorthand) to arrange menu cards responsively.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents a "Hostel Canteen Menu" webpage displaying food items inside a flexible layout container (<div class="menu-wrap">).
+The container uses display: flex, flex-direction: row, flex-wrap: wrap, justify-content: center, and gap: 15px so cards align horizontally, stay centered, 
+and wrap cleanly onto new rows on smaller screens. Each menu card (<div class="item">) uses flex: 1 1 200px to grow and shrink evenly from a 200px base width, 
+styled with a light background (#f8fafc), solid border (#cbd5e1), 12px padding, rounded corners (6px), and centered text.
+The menu features three items—Cold Coffee (₹60), Grilled Sandwich (₹70), and Paneer Patty (₹30)—with bold amber price tags (.cost) rendered using the Indian Rupee HTML entity (&#8377;).
+
+OUTPUT: A responsive hostel canteen menu webpage displaying centered, evenly spaced food cards that automatically wrap across different screen widths.
